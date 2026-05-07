@@ -7,6 +7,7 @@ import 'package:camera/camera.dart';
 import 'package:image/image.dart' as img;
 import 'yolo_detector.dart';
 import 'package:url_launcher/url_launcher.dart';
+import 'sensor_service.dart';
 
 class CameraPage extends StatefulWidget {
   const CameraPage({super.key});
@@ -21,6 +22,8 @@ class _CameraPageState extends State<CameraPage> {
   bool isCameraInitialized = false;
   int selectedCameraIndex = 0;
 
+final SensorService sensorService = SensorService();
+
   final YoloDetector _detector = YoloDetector();
   List<DetectionResult> _detections = [];
   bool _isDetecting = false;
@@ -34,11 +37,17 @@ class _CameraPageState extends State<CameraPage> {
   ];
 
   @override
-  void initState() {
-    super.initState();
-    _loadModel();
-    _initCamera();
-  }
+void initState() {
+  super.initState();
+  _loadModel();
+  _initCamera();
+
+  sensorService.start(); // 👈 START sensors
+
+  sensorService.sensorStream.listen((data) {
+    print(data); // 👈 just prints values for now
+  });
+}
 
   Future<void> _loadModel() async {
     try {
