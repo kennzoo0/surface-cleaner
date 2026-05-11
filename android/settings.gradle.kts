@@ -14,6 +14,7 @@ pluginManagement {
         google()
         mavenCentral()
         gradlePluginPortal()
+        maven { url = uri("https://jitpack.io") }  // ← ADD HERE TOO
     }
 }
 
@@ -24,3 +25,4 @@ plugins {
 }
 
 include(":app")
+

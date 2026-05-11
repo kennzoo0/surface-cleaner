@@ -17,21 +17,21 @@ void start() {
   gyroX = g.x;
   gyroY = g.y;
   gyroZ = g.z;
-  _emit();
+  //_emit();
 });
 
   accelerometerEventStream().listen((a) {
     accelX = a.x;
     accelY = a.y;
     accelZ = a.z;
-    _emit();
+   // _emit();
   });
 
   magnetometerEventStream().listen((m) {
     magX = m.x;
     magY = m.y;
     magZ = m.z;
-    _emit();
+    //_emit();
   });
 }
 

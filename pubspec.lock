@@ -105,6 +105,14 @@ packages:
       url: "https://pub.dev"
     source: hosted
     version: "1.0.8"
+  equatable:
+    dependency: transitive
+    description:
+      name: equatable
+      sha256: "3e0141505477fd8ad55d6eb4e7776d3fe8430be8e497ccb1521370c3f21a3e2b"
+      url: "https://pub.dev"
+    source: hosted
+    version: "2.0.8"
   fake_async:
     dependency: transitive
     description:
@@ -413,6 +421,14 @@ packages:
       url: "https://pub.dev"
     source: hosted
     version: "3.1.5"
+  uvccamera:
+    dependency: "direct main"
+    description:
+      name: uvccamera
+      sha256: d47266897e71923f9a52bbcd4aa55cc891776441cd72257df69df453697e8917
+      url: "https://pub.dev"
+    source: hosted
+    version: "0.0.13"
   vector_math:
     dependency: transitive
     description:

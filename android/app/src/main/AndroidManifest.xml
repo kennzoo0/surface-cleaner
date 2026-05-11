@@ -6,6 +6,10 @@
     <!-- ✅ Optional: Require camera hardware -->
     <uses-feature android:name="android.hardware.camera" android:required="true"/>
 
+    <!-- ✅ USB Webcam Support -->
+    <uses-feature android:name="android.hardware.usb.host" android:required="false" />
+    <uses-feature android:name="android.hardware.camera.external" android:required="false" />
+
     <application
         android:label="surface_cleaner"
         android:name="${applicationName}"
